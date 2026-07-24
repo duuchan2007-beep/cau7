@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body onload="addTabIndex()">
+<h1>Interactive Photo Gallery</h1>
+
+<div id="image">
+    Di chuột hoặc nhấn Tab vào ảnh để xem trước
+</div>
+
+<div class="gallery">
+    <img class="preview"
+         src="https://media-cdn-v2.laodong.vn/storage/newsportal/2023/10/12/1253579/Vinh-Ha-Long-1.jpg?w=800&crop=auto&scale=both"
+         alt="vịnh hạ long"
+         onmouseover="upDate(this)"
+         onmouseleave="undo()"
+         onfocus="upDate(this)"
+         onblur="undo()">
+
+    <img class="preview"
+         src="https://ik.imagekit.io/tvlk/blog/2023/06/du-lich-cua-lo-acc-2.jpeg?tr=q-70,c-at_max,w-1000,h-600"
+         alt="của lò"
+         onmouseover="upDate(this)"
+         onmouseleave="undo()"
+         onfocus="upDate(this)"
+         onblur="undo()">
+    <img class="preview"
+         src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS07Gl1dphgOycEITDgioTgw9MKHnYB6AXUGySE0m8Otg&s=10"
+         alt="cát bà"
+         onmouseover="upDate(this)"
+         onmouseleave="undo()"
+         onfocus="upDate(this)"
+         onblur="undo()">
+
+</div>
+<script src="script.js"></script>
+
+</body>
+</body>
+</html>
